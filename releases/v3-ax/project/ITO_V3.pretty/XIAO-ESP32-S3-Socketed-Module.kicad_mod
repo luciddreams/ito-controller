@@ -1,0 +1,185 @@
+(footprint "XIAO-ESP32-S3-Socketed-Module"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Mechanical representation of socketed Seeed XIAO ESP32-S3, USB toward +X; no electrical pads; J40/J41 carry all 14 module connections; nominal board envelope 20.975 x 17.8 mm from Seeed DIP library; deliberately no courtyard because it vertically overlaps its sockets")
+	(tags "XIAO ESP32-S3 socketed module mechanical USB right")
+	(property "Reference" "U1"
+		(at 0 -10.25 0)
+		(layer "F.Fab")
+		(uuid "f787ca55-6984-4b43-8493-ca81a7e928df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XIAO ESP32-S3 (socketed)"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4c8f76d8-7df0-454b-b1a1-452e2ce0c72a")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
+		)
+	)
+	(property "Datasheet" "https://wiki.seeedstudio.com/xiao_esp32s3_getting_started/"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cb2fc7e5-06f6-4a61-8aaa-23fad7756387")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fb419041-7042-49c2-af22-77850ce1a869")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 10.541 -4.495)
+		(end 11.551272 -4.491272)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "d1d3e8ea-830e-4d29-ac72-bbc6a1aba253")
+	)
+	(fp_line
+		(start 11.551 4.504)
+		(end 10.541 4.504)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "024d63d4-6a27-4606-a529-a5047c593bc6")
+	)
+	(fp_line
+		(start 12.051 -3.991272)
+		(end 12.051 4.004)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c7463af6-968c-407a-88ec-792b58fec409")
+	)
+	(fp_rect
+		(start -10.425 -8.9)
+		(end 10.55 8.9)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3f272ed4-b91d-4d02-beb6-ccb29dbe9efc")
+	)
+	(fp_arc
+		(start 11.551272 -4.491272)
+		(mid 11.904644 -4.344724)
+		(end 12.051 -3.991272)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0fda3303-87b9-4a01-b937-a6da4685672c")
+	)
+	(fp_arc
+		(start 12.051 4.004)
+		(mid 11.904553 4.357553)
+		(end 11.551 4.504)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ece8db83-870c-4e6f-8afc-f90be823d789")
+	)
+	(fp_circle
+		(center 7.62 -7.62)
+		(end 7.92 -7.62)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "02a94187-22d2-4d8b-b201-3b5aaacfc42f")
+	)
+	(fp_text user "D0"
+		(at 6.15 -7.62 0)
+		(layer "F.Fab")
+		(uuid "cd1485e9-814d-4b5b-8db6-60d4b0b310ff")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "5V"
+		(at 6.15 7.62 0)
+		(layer "F.Fab")
+		(uuid "88fbf857-04a8-48a3-a98f-ce309de99910")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "USB"
+		(at 11.25 0 90)
+		(layer "F.Fab")
+		(uuid "6045a0b2-e77a-4ec6-bbba-f767807df83e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/XIAO-ESP32S3-Seeed-normalized.step"
+		(offset
+			(xyz 0 0 11.05)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/3dmodels/XIAO_HTSW-107-07-G-S_pair_assembled.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

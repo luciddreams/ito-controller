@@ -1,0 +1,119 @@
+(footprint "Littelfuse_451"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(attr smd)
+	(descr "Littelfuse 451/453 recommended pad layout rev2025-12-01; manufacturer landpattern, assembly qualification pending")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.Fab")
+		(uuid "0788329b-c0d9-407d-a38a-591cd2b408ed")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "5A / 125V DC 0451005.MRL"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "9fced8f3-6195-4ad2-9b96-e65343e348e9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "65e3d831-0b04-40af-be9c-2e31d77b7802")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1b4053b7-05d2-4a96-adbb-3f3993c956bc")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.685 -1.825)
+		(end 3.685 -1.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0b1cc38c-e18b-45de-9ea2-b5d68057779c")
+	)
+	(fp_line
+		(start -3.685 1.825)
+		(end -3.685 -1.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "32f5d56f-9171-4075-9399-ec5b52762345")
+	)
+	(fp_line
+		(start 3.685 -1.825)
+		(end 3.685 1.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b7e161dc-6e28-4c97-a7d5-74174f7a1f01")
+	)
+	(fp_line
+		(start 3.685 1.825)
+		(end -3.685 1.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9cfec66a-a684-4777-a547-440d608e54a4")
+	)
+	(pad "1" smd rect
+		(at -2.455 0)
+		(size 1.96 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "23d58563-92f8-4b2c-b5ef-a33c95a903a5")
+	)
+	(pad "2" smd rect
+		(at 2.455 0)
+		(size 1.96 3.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "2255d55f-69e8-4cf0-9769-74f95f119011")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Littelfuse_451_dimensioned.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

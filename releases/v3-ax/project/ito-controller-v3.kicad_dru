@@ -1,0 +1,477 @@
+(version 1)
+# Preview-specific minimum widths from docs/common-power-review.md and blocker review.
+# Use project netclasses so the rules are evaluated consistently by KiCad DRC.
+(rule "Heater and 24V current nets minimum 2mm"
+  (condition "A.hasNetclass('Heater24')")
+  (constraint track_width (min 2mm)))
+(rule "TEC current route minimum 1.5mm"
+  (condition "A.hasNetclass('TEC_Power')")
+  (constraint track_width (min 1.5mm)))
+(rule "Fan power minimum 1mm"
+  (condition "A.hasNetclass('Fan_Power')")
+  (constraint track_width (min 1mm)))
+(rule "Logic supply minimum 0.5mm"
+  (condition "A.hasNetclass('Logic5V')")
+  (constraint track_width (min 0.5mm)))
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_25008b458682476595bfc73f0285ac7e
+
+
+# Removed unverified exception for long undersized power segment: Sense_27cd4318e1f7483882521810c41ccc5e
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_7e321732a89c44019e5da2d507b3e38b
+
+
+# Removed unverified exception for long undersized power segment: Sense_f17fac9cba5d4a02b926c8ed4ba74c10
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_00bc97f729a44e6c8dd7263c1c20946f
+
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_aad52be268e94291a5bf4462f1314f62
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_e0ce6498b6054cbe8485d87ef9fcaf43
+
+
+# Removed unverified exception for long undersized power segment: Sense_0feb6405abe34a77b1748d3292300678
+
+# Removed unverified exception for long undersized power segment: Sense_29a833e884dd40c7986377d7c5dde66a
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_b8093245455744f5b00abc9a1f6ffabd
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_2d3c8a2acc414d84acb077a71db43615
+
+# Removed unverified exception for long undersized power segment: Sense_f59f7cbfccd84a279572be033fe226d3
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_3fc277f5574c48338c8078a6ae42bb86
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_85a2562664834901af6719e3dabf6f0a
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_a545733882ac468088b722accdb3dfeb
+
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_fd05c25dbea0472fa59bb0b54bea4648
+
+# Removed unverified exception for long undersized power segment: Sense_43b5c872346c44248b42c66ee28704c6
+
+# Removed unverified exception for long undersized power segment: Sense_9f52fc2782ad433f95e34d56d9a56d79
+
+
+# Removed unverified exception for long undersized power segment: Sense_346a11eab19f47f7993d469f83ad7080
+
+
+# Removed unverified exception for long undersized power segment: Sense_be5291a2e3874ada94c1e44e2ff427d7
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_bbfd78ed3b1c44f5bb11ac55363970e4
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_32685ebb4f7d40a79593634c3d88bcc6
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_f6e3271c77774db8a5b1cc7bb7b064c3
+
+# Removed unverified exception for long undersized power segment: Sense_75df85ce0a66457491262868ca5b5527
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_542ba27446c04eb6aef9b90cd2b0126e
+
+# Removed unverified exception for long undersized power segment: Sense_f227848af3714f3ca1ad7f54c12dfdde
+
+# Removed unverified exception for long undersized power segment: Sense_2f978a751eb44738bc47bb19d8e60b70
+
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_11398a33a4314835be6e941edc8c4b28
+
+# Removed unverified exception for long undersized power segment: Sense_41474c4438474f0e8d4055b1e3601ce1
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Removed unverified exception for long undersized power segment: Sense_8bfa5b22a48c492db3b5481a83300059
+
+
+# Removed unverified exception for long undersized power segment: Sense_d48944257d6e4520bac445c7e235181f
+
+# Reviewed sense and test-point branches only.
+(rule "Sense path 0055581c-a616-4a7e-996f-f3e83f3e15b4" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_0055581ca6164a7e996ff3e83f3e15b4')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 00bc97f7-29a4-4e6c-8dd7-263c1c20946f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_00bc97f729a44e6c8dd7263c1c20946f')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 012ba331-7e0f-4857-8563-008ad72988d7" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_012ba3317e0f48578563008ad72988d7')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 05a952d5-0b0a-4e22-962d-6ea4041c0d4e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_05a952d50b0a4e22962d6ea4041c0d4e')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 06a9f30c-d9d2-4d27-a2dc-dc670128d917" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_06a9f30cd9d24d27a2dcdc670128d917')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 0828b343-6627-4ab6-950f-dcfff1b3df57" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_0828b34366274ab6950fdcfff1b3df57')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 0834a191-c821-4847-92fc-dcae9b81511d" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_0834a191c821484792fcdcae9b81511d')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 0aa124e1-d212-43b1-a45e-7fefa37f8048" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_0aa124e1d21243b1a45e7fefa37f8048')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 0b269440-7513-4f96-842b-e41a441b4c7e" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_0b26944075134f96842be41a441b4c7e')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 0b8510a4-d441-4953-a027-51a96efb4a9f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_0b8510a4d4414953a02751a96efb4a9f')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 0ed98981-7009-448d-8eef-601cca5a8d09" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_0ed989817009448d8eef601cca5a8d09')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 0feb6405-abe3-4a77-b174-8d3292300678" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_0feb6405abe34a77b1748d3292300678')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 10e5d0d5-868e-4278-8a3f-c6cffd12a41e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_10e5d0d5868e42788a3fc6cffd12a41e')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 10f57f1d-130b-43d1-8aac-82be9596d1fc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_10f57f1d130b43d18aac82be9596d1fc')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 11398a33-a431-4835-be6e-941edc8c4b28" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_11398a33a4314835be6e941edc8c4b28')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 12c2fc3b-2bf8-4208-b9b9-8315ad53850f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_12c2fc3b2bf84208b9b98315ad53850f')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 150078e8-4330-483d-bd53-7d0c85fe8091" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_150078e84330483dbd537d0c85fe8091')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 170bcd03-47c1-4d70-afc8-40dbb69bb9c3" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 1.300000mm && A.enclosedByArea('Sense_170bcd0347c14d70afc840dbb69bb9c3')") (constraint track_width (min 1.300000mm)))
+(rule "Sense path 18042fa2-ab9f-447e-aa38-b0e0bdd5cfbd" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_18042fa2ab9f447eaa38b0e0bdd5cfbd')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 18a0050e-50aa-4901-b640-02cc1c87b1c8" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 1.250000mm && A.enclosedByArea('Sense_18a0050e50aa4901b64002cc1c87b1c8')") (constraint track_width (min 1.250000mm)))
+(rule "Sense path 1ee0ef76-d8dc-48d1-872a-e7a52b45d200" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_1ee0ef76d8dc48d1872ae7a52b45d200')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 22836dce-4bb4-4e9c-b422-9b8307d7a313" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_22836dce4bb44e9cb4229b8307d7a313')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 238dca8d-784f-43a1-b15b-0faa16d23b29" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_238dca8d784f43a1b15b0faa16d23b29')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 24fb6a78-849c-47c6-8b78-6e21b7d01a20" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_24fb6a78849c47c68b786e21b7d01a20')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 25008b45-8682-4765-95bf-c73f0285ac7e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_25008b458682476595bfc73f0285ac7e')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 257b174d-441c-476f-86be-e0bb08d74e31" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.500000mm && A.enclosedByArea('Sense_257b174d441c476f86bee0bb08d74e31')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path 25ec2139-da14-433a-ac99-b00f6e26db86" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_25ec2139da14433aac99b00f6e26db86')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 27cd4318-e1f7-4838-8252-1810c41ccc5e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 1.200000mm && A.enclosedByArea('Sense_27cd4318e1f7483882521810c41ccc5e')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 29a833e8-84dd-40c7-9863-77d7c5dde66a" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_29a833e884dd40c7986377d7c5dde66a')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 2cd6f9dc-7689-4c5c-b6b0-81b511f2e64f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_2cd6f9dc76894c5cb6b081b511f2e64f')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 2d3c8a2a-cc41-4d84-acb0-77a71db43615" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_2d3c8a2acc414d84acb077a71db43615')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 2f978a75-1eb4-4738-bc47-bb19d8e60b70" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_2f978a751eb44738bc47bb19d8e60b70')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 3098c196-3142-4476-a84c-f29a6eb30ff7" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 1.000000mm && A.enclosedByArea('Sense_3098c19631424476a84cf29a6eb30ff7')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path 31c7040c-7079-48fc-8ece-b903cf6ab90e" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 1.200000mm && A.enclosedByArea('Sense_31c7040c707948fc8eceb903cf6ab90e')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 32685ebb-4f7d-40a7-9593-634c3d88bcc6" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_32685ebb4f7d40a79593634c3d88bcc6')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 338c9edf-012c-439d-8038-baada3c15e49" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_338c9edf012c439d8038baada3c15e49')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 346a11ea-b19f-47f7-993d-469f83ad7080" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_346a11eab19f47f7993d469f83ad7080')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 381be7bf-44b9-4110-b318-c48b57641474" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_381be7bf44b94110b318c48b57641474')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 3864c94d-a9bc-4e53-9c1e-ca783a35c5c1" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_3864c94da9bc4e539c1eca783a35c5c1')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 3fc277f5-574c-4833-8c80-78a6ae42bb86" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_3fc277f5574c48338c8078a6ae42bb86')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 41474c44-3847-4f0e-8d40-55b1e3601ce1" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_41474c4438474f0e8d4055b1e3601ce1')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 43b5c872-346c-4424-8b42-c66ee28704c6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_43b5c872346c44248b42c66ee28704c6')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 447fe90f-ef15-4a23-915a-1f01a0cab2aa" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_447fe90fef154a23915a1f01a0cab2aa')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 44e6e842-701d-4e1f-a5ba-50613b196483" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_44e6e842701d4e1fa5ba50613b196483')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 46079bec-86b8-494a-9dde-cd61d6c8f044" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 1.380000mm && A.enclosedByArea('Sense_46079bec86b8494a9ddecd61d6c8f044')") (constraint track_width (min 1.380000mm)))
+(rule "Sense path 46ca8454-8fae-4370-b7c3-290f6c3e2911" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_46ca84548fae4370b7c3290f6c3e2911')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 49bf2a2f-ef3e-4e41-80ff-d69cb94b6491" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_49bf2a2fef3e4e4180ffd69cb94b6491')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 4d4ad62a-0bda-4eee-84fd-bedaecd4c34b" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_4d4ad62a0bda4eee84fdbedaecd4c34b')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 4d702c87-8ff6-40bc-8ef4-9a782a052101" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_4d702c878ff640bc8ef49a782a052101')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 4ed79753-d9b6-45d9-9d29-b8b1221e9db9" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_4ed79753d9b645d99d29b8b1221e9db9')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 5039302e-d7db-4dbf-9db5-9d9b95971bbc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_5039302ed7db4dbf9db59d9b95971bbc')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 5346d1b7-bf6a-444b-b1f1-6147580855b4" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.400000mm && A.enclosedByArea('Sense_5346d1b7bf6a444bb1f16147580855b4')") (constraint track_width (min 0.400000mm)))
+(rule "Sense path 542ba274-46c0-4eb6-aef9-b90cd2b0126e" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_542ba27446c04eb6aef9b90cd2b0126e')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 57548c42-7953-40e7-b846-cc63fa243154" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_57548c42795340e7b846cc63fa243154')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 59990fce-7f02-4811-bcf3-4bd0b95980ef" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_59990fce7f024811bcf34bd0b95980ef')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 5bde4c69-d8f9-4ad7-b42e-f81a5e718950" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_5bde4c69d8f94ad7b42ef81a5e718950')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 60c4ff35-9a7f-4b1e-adb8-b218598cd95f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_60c4ff359a7f4b1eadb8b218598cd95f')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 6168e35d-8c6c-4ffc-bba3-5441db1b2943" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_6168e35d8c6c4ffcbba35441db1b2943')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 633fd1da-d968-4000-99d6-16132cdd3072" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_633fd1dad968400099d616132cdd3072')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 6391bcac-1ca5-4ac2-be21-7fa0b655aad8" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 1.200000mm && A.enclosedByArea('Sense_6391bcac1ca54ac2be217fa0b655aad8')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 643836ae-b4f2-4540-ab9a-e4d9d58309dd" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_643836aeb4f24540ab9ae4d9d58309dd')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 65b52182-856b-4aa4-ae65-fd980a1e3f30" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.500000mm && A.enclosedByArea('Sense_65b52182856b4aa4ae65fd980a1e3f30')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path 694089d3-b4e1-457c-9793-47f7e2360aba" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_694089d3b4e1457c979347f7e2360aba')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 6a9ba9db-5e13-4c0c-aab5-529d7a41af26" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_6a9ba9db5e134c0caab5529d7a41af26')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 6af1c044-c3d8-4721-8476-b09d3f9baeb6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_6af1c044c3d847218476b09d3f9baeb6')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 6c5b2024-9ebe-4d6c-9d0d-4cd4a67ee8f3" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_6c5b20249ebe4d6c9d0d4cd4a67ee8f3')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 6d1b348c-e3f6-4a7e-a051-1c251cab797f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.500000mm && A.enclosedByArea('Sense_6d1b348ce3f64a7ea0511c251cab797f')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path 7181ff49-d0dd-4014-acb7-b68d59e61d17" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_7181ff49d0dd4014acb7b68d59e61d17')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 71ee6f4a-fd81-4307-8237-76823badb25c" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_71ee6f4afd814307823776823badb25c')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 73017f5b-604a-46be-9b4b-a211a35e3766" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_73017f5b604a46be9b4ba211a35e3766')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 756af608-a678-41df-b35e-fd20d2e64cd8" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_756af608a67841dfb35efd20d2e64cd8')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 75df85ce-0a66-4574-9126-2868ca5b5527" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_75df85ce0a66457491262868ca5b5527')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 7b72aa69-cbfc-4cdf-8350-6748b92a14e0" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_7b72aa69cbfc4cdf83506748b92a14e0')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 7bb5ca88-a11c-49ea-9a78-40a086154b3e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_7bb5ca88a11c49ea9a7840a086154b3e')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 7bc070a4-6a5c-4de2-b1c4-d663fbfa6e10" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_7bc070a46a5c4de2b1c4d663fbfa6e10')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 7d64be2d-b2f2-4121-8556-ee3a40600c15" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_7d64be2db2f241218556ee3a40600c15')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 7e02c75f-25b4-40ee-b86d-c32ae0b0adf5" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_7e02c75f25b440eeb86dc32ae0b0adf5')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 7e321732-a89c-4401-9e5d-a2d507b3e38b" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_7e321732a89c44019e5da2d507b3e38b')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 7fd08c3c-2160-4f26-9f95-c1dd7419be35" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 1.000000mm && A.enclosedByArea('Sense_7fd08c3c21604f269f95c1dd7419be35')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path 82e5e5f0-dd65-4b82-8022-1bc576530baa" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_82e5e5f0dd654b8280221bc576530baa')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 85a25626-6483-4901-af67-19e3dabf6f0a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_85a2562664834901af6719e3dabf6f0a')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 894f7982-57d3-4987-842c-b6213666e420" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_894f798257d34987842cb6213666e420')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 8b956b5f-41ad-4cd3-ad69-19b46e2ee154" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.880000mm && A.enclosedByArea('Sense_8b956b5f41ad4cd3ad6919b46e2ee154')") (constraint track_width (min 0.880000mm)))
+(rule "Sense path 8bfa5b22-a48c-492d-b3b5-481a83300059" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_8bfa5b22a48c492db3b5481a83300059')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path 8d2d6dbf-4d51-465c-bd7c-e10ff8f2fe03" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_8d2d6dbf4d51465cbd7ce10ff8f2fe03')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 8d860581-dba7-4684-be73-1b379d194446" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_8d860581dba74684be731b379d194446')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 916b5cce-ad6a-4a37-8438-758a708f496d" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_916b5ccead6a4a378438758a708f496d')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path 916dd533-1435-48d4-b953-f3257f1bd30b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_916dd533143548d4b953f3257f1bd30b')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path 975a1b68-4b5d-44a8-a2ad-5863458aaa35" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_975a1b684b5d44a8a2ad5863458aaa35')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 993f871b-65dc-4a50-9249-08764838b534" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 1.200000mm && A.enclosedByArea('Sense_993f871b65dc4a50924908764838b534')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path 9a8ae830-6afd-420c-9cb2-2b24c7a7b3e9" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_9a8ae8306afd420c9cb22b24c7a7b3e9')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path 9f52fc27-82ad-433f-95e3-4d56d9a56d79" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.250000mm && A.enclosedByArea('Sense_9f52fc2782ad433f95e34d56d9a56d79')") (constraint track_width (min 1.250000mm)))
+(rule "Sense path a0a483c6-fbea-446c-a77c-d11e079d080e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_a0a483c6fbea446ca77cd11e079d080e')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path a0fa5ce9-53ec-4037-8645-649e94a8e00a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_a0fa5ce953ec40378645649e94a8e00a')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path a4139611-9869-4bc1-98e0-56fe46b25a20" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_a413961198694bc198e056fe46b25a20')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path a5457338-82ac-4680-88b7-22accdb3dfeb" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_a545733882ac468088b722accdb3dfeb')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path a5fba0a1-9215-4c08-9230-2ac038bcdae4" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_a5fba0a192154c0892302ac038bcdae4')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path a7791ffb-7291-491a-96e7-0cc3128a4ca4" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.500000mm && A.enclosedByArea('Sense_a7791ffb7291491a96e70cc3128a4ca4')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path aad52be2-68e9-4291-a5bf-4462f1314f62" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_aad52be268e94291a5bf4462f1314f62')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path ad3e7883-8da1-4676-a0bb-11ab5ce22881" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_ad3e78838da14676a0bb11ab5ce22881')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path b1d94194-5db5-4c3a-8cba-0d9186ab4b9a" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_b1d941945db54c3a8cba0d9186ab4b9a')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path b21596a1-0ff5-4465-9deb-0fda92453d5d" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_b21596a10ff544659deb0fda92453d5d')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path b4321c7a-8841-4083-9448-0396b1681315" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.500000mm && A.enclosedByArea('Sense_b4321c7a8841408394480396b1681315')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path b4a61d51-c592-470c-80b1-1c74e119cc71" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_b4a61d51c592470c80b11c74e119cc71')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path b4d6694a-cf6a-4f8d-8ab0-9af75006af13" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_b4d6694acf6a4f8d8ab09af75006af13')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path b7106c74-bef1-4970-8edd-fe15df34478f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_b7106c74bef149708eddfe15df34478f')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path b8093245-4557-44f5-b00a-bc9a1f6ffabd" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_b8093245455744f5b00abc9a1f6ffabd')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path bbfd78ed-3b1c-44f5-bb11-ac55363970e4" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_bbfd78ed3b1c44f5bb11ac55363970e4')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path bca6fdfa-0fc3-4aac-9b24-dc13aa7a3f52" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_bca6fdfa0fc34aac9b24dc13aa7a3f52')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path bd30f1c9-657e-4f58-a949-63147de71299" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_bd30f1c9657e4f58a94963147de71299')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path be5291a2-e387-4ada-94c1-e44e2ff427d7" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_be5291a2e3874ada94c1e44e2ff427d7')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path c04cac35-a345-406a-b40f-0f6bfddf43ba" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 1.400000mm && A.enclosedByArea('Sense_c04cac35a345406ab40f0f6bfddf43ba')") (constraint track_width (min 1.400000mm)))
+(rule "Sense path c12ae535-9258-498b-a5b6-36695ff956bc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_c12ae5359258498ba5b636695ff956bc')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path c15d58a2-6cb4-42b6-a016-78ad1b7101dc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 1.200000mm && A.enclosedByArea('Sense_c15d58a26cb442b6a01678ad1b7101dc')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path c5e6d2be-5bdd-4114-9e70-1276856fe767" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_c5e6d2be5bdd41149e701276856fe767')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path c645be2e-a2e4-44a0-8756-08fca4f1b74a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_c645be2ea2e444a0875608fca4f1b74a')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path c66a98c2-49eb-4628-a172-e662114d1ea9" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_c66a98c249eb4628a172e662114d1ea9')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path c9f3fe15-9ec3-4598-84b7-02e9f7beffba" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_c9f3fe159ec3459884b702e9f7beffba')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path ccfa63eb-3b9a-4b00-8a43-ba9434ec0950" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_ccfa63eb3b9a4b008a43ba9434ec0950')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path cd923dab-82a8-4214-8013-aea05bb89373" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_cd923dab82a842148013aea05bb89373')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path cddaced0-5206-4b06-8c9b-6b959325943e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 1.000000mm && A.enclosedByArea('Sense_cddaced052064b068c9b6b959325943e')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path ce220d5f-ba9a-48d0-b964-2fb0b8a8dba0" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_ce220d5fba9a48d0b9642fb0b8a8dba0')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path d1249fd4-2179-4071-9716-bca21729bf1f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_d1249fd4217940719716bca21729bf1f')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path d1322434-41bf-465c-9194-05a4f2207bfa" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_d132243441bf465c919405a4f2207bfa')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path d18e4329-6314-4411-92c6-6972345cd842" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_d18e43296314441192c66972345cd842')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path d1ee1537-874d-4260-abf9-ed6d1d4c4731" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 1.000000mm && A.enclosedByArea('Sense_d1ee1537874d4260abf9ed6d1d4c4731')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path d20caa5a-6f6e-46c1-b86e-a7a50ae95789" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_d20caa5a6f6e46c1b86ea7a50ae95789')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path d22c6e31-8060-4aab-8df7-465736718dc4" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.500000mm && A.enclosedByArea('Sense_d22c6e3180604aab8df7465736718dc4')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path d3145c1c-07ef-43a4-b199-0aa51ed50b06" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_d3145c1c07ef43a4b1990aa51ed50b06')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path d451048a-5bd6-4f0a-ad78-d109576b6a9d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_d451048a5bd64f0aad78d109576b6a9d')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path d4894425-7d6e-4520-bac4-45c7e235181f" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_d48944257d6e4520bac445c7e235181f')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path d5d65f57-7232-4f7f-8a9a-c89629d67e5c" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_d5d65f5772324f7f8a9ac89629d67e5c')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path db379da2-0bf6-4e26-9a9a-598ae9715eb3" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_db379da20bf64e269a9a598ae9715eb3')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path ddb291cb-d5d0-4a70-9f25-5ece4db2e11b" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_ddb291cbd5d04a709f255ece4db2e11b')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path dfcb6fb1-bcba-4ee6-99fd-faeaad470551" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_dfcb6fb1bcba4ee699fdfaeaad470551')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path e01604d0-04cf-4554-aaac-91799be35cf7" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.680000mm && A.enclosedByArea('Sense_e01604d004cf4554aaac91799be35cf7')") (constraint track_width (min 0.680000mm)))
+(rule "Sense path e0ce6498-b605-4cbe-8485-d87ef9fcaf43" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_e0ce6498b6054cbe8485d87ef9fcaf43')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path e1519a9f-b5c9-46d7-9841-c302bb2e3bd6" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_e1519a9fb5c946d79841c302bb2e3bd6')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path e3ae4a11-8ec4-4f86-abe4-9a1e74f42f2d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 1.200000mm && A.enclosedByArea('Sense_e3ae4a118ec44f86abe49a1e74f42f2d')") (constraint track_width (min 1.200000mm)))
+(rule "Sense path e517598d-699d-4284-bd4b-dbd2a293d1ea" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_e517598d699d4284bd4bdbd2a293d1ea')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path e814feec-6591-49aa-a069-6ebce2c36043" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.200000mm && A.enclosedByArea('Sense_e814feec659149aaa0696ebce2c36043')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path e8865dbb-c16c-4640-a6b2-309949de8cad" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 1.000000mm && A.enclosedByArea('Sense_e8865dbbc16c4640a6b2309949de8cad')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path e953633f-e05a-4001-9626-a3ff8dad1edd" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.500000mm && A.enclosedByArea('Sense_e953633fe05a40019626a3ff8dad1edd')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path ec27803a-ada9-4a83-a37f-d5b984f4863e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.200000mm && A.enclosedByArea('Sense_ec27803aada94a83a37fd5b984f4863e')") (constraint track_width (min 0.200000mm)))
+(rule "Sense path ef89c0c7-79df-41f5-92e7-f8fb24a8509b" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.250000mm && A.enclosedByArea('Sense_ef89c0c779df41f592e7f8fb24a8509b')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path ef910a56-05ea-4d26-b538-a4a04af84195" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 1.000000mm && A.enclosedByArea('Sense_ef910a5605ea4d26b538a4a04af84195')") (constraint track_width (min 1.000000mm)))
+(rule "Sense path f0aff2bc-3adb-4b6a-90b5-716dd98c2683" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_f0aff2bc3adb4b6a90b5716dd98c2683')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path f17fac9c-ba5d-4a02-b926-c8ed4ba74c10" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_f17fac9cba5d4a02b926c8ed4ba74c10')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path f227848a-f371-4f3c-a1ad-7f54c12dfdde" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_f227848af3714f3ca1ad7f54c12dfdde')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path f59f7cbf-ccd8-4a27-9572-be033fe226d3" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_f59f7cbfccd84a279572be033fe226d3')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path f6e3271c-7777-4db8-a5b1-cc7bb7b064c3" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VREG' && A.Width == 0.600000mm && A.enclosedByArea('Sense_f6e3271c77774db8a5b1cc7bb7b064c3')") (constraint track_width (min 0.600000mm)))
+(rule "Sense path f890241f-8fbf-4ced-b35c-af7d257e23eb" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_OUT' && A.Width == 0.500000mm && A.enclosedByArea('Sense_f890241f8fbf4cedb35caf7d257e23eb')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path f90f0f92-f99e-4962-abae-523d504eb99f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VREG' && A.Width == 0.500000mm && A.enclosedByArea('Sense_f90f0f92f99e4962abae523d504eb99f')") (constraint track_width (min 0.500000mm)))
+(rule "Sense path f962d11f-00c8-4428-9e83-001d3312a9bf" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.840000mm && A.enclosedByArea('Sense_f962d11f00c844289e83001d3312a9bf')") (constraint track_width (min 0.840000mm)))
+(rule "Sense path fcfeffb6-ccc4-4172-979b-fc75f13fbfda" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VREG' && A.Width == 0.800000mm && A.enclosedByArea('Sense_fcfeffb6ccc44172979bfc75f13fbfda')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path fd05c25d-bea0-472f-a59b-b0b54bea4648" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_OUT' && A.Width == 0.250000mm && A.enclosedByArea('Sense_fd05c25dbea0472fa59bb0b54bea4648')") (constraint track_width (min 0.250000mm)))
+(rule "Sense path fda9b54c-52bd-46a1-8c59-ed64d74adce0" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_OUT' && A.Width == 0.800000mm && A.enclosedByArea('Sense_fda9b54c52bd46a18c59ed64d74adce0')") (constraint track_width (min 0.800000mm)))
+(rule "Sense path fef8215d-0c19-4a76-bb7a-b2fcec9de5aa" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_OUT' && A.Width == 0.600000mm && A.enclosedByArea('Sense_fef8215d0c194a76bb7ab2fcec9de5aa')") (constraint track_width (min 0.600000mm)))
+# Local signal branches and short, provisional power neckdowns.
+(rule "Reviewed sense 0726fdba-29bf-4a6f-be2d-4238b91c047b" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_0726fdba29bf4a6fbe2d4238b91c047b')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed neck 10c3329b-94ab-4ac6-9ee6-f0208b7ef482" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.710000mm && A.enclosedByArea('Reviewed_10c3329b94ab4ac69ee6f0208b7ef482')") (constraint track_width (min 1.710000mm)))
+(rule "Reviewed sense 12029d35-fce6-413c-827f-651894b75721" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.670000mm && A.enclosedByArea('Reviewed_12029d35fce6413c827f651894b75721')") (constraint track_width (min 1.670000mm)))
+(rule "Reviewed neck 2275fce1-9da8-4e31-a2c0-6af809528db3" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.890000mm && A.enclosedByArea('Reviewed_2275fce19da84e31a2c06af809528db3')") (constraint track_width (min 1.890000mm)))
+(rule "Reviewed neck 22e3f8e6-075e-4d78-9d29-cd8201f77b43" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_22e3f8e6075e4d789d29cd8201f77b43')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed sense 2b4f1cc1-5d55-4679-9256-54c1f67638f7" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.060000mm && A.enclosedByArea('Reviewed_2b4f1cc15d554679925654c1f67638f7')") (constraint track_width (min 1.060000mm)))
+(rule "Reviewed neck 3dd68f5b-f520-454f-a9a6-f049f5c9089d" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_IN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_3dd68f5bf520454fa9a6f049f5c9089d')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed sense 42dedd8b-6373-420f-82ae-61bc3aa5f450" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.380000mm && A.enclosedByArea('Reviewed_42dedd8b6373420f82ae61bc3aa5f450')") (constraint track_width (min 1.380000mm)))
+(rule "Reviewed sense 4c95f269-f716-41cb-b316-90b5d9db56d0" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_4c95f269f71641cbb31690b5d9db56d0')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed sense 56d4a607-4e9d-4a69-85ef-ab4363ec7be2" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_56d4a6074e9d4a6985efab4363ec7be2')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed neck 57ecc23d-a56e-4de8-8f68-2af10a978375" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_SW' && A.Width == 0.840000mm && A.enclosedByArea('Reviewed_57ecc23da56e4de88f682af10a978375')") (constraint track_width (min 0.840000mm)))
+(rule "Reviewed neck 5898a1fa-1525-4db5-a954-1fce3fbd8a12" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.430000mm && A.enclosedByArea('Reviewed_5898a1fa15254db5a9541fce3fbd8a12')") (constraint track_width (min 1.430000mm)))
+(rule "Reviewed sense 5fed7971-c499-4e9d-be6f-009090d99b7e" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.710000mm && A.enclosedByArea('Reviewed_5fed7971c4994e9dbe6f009090d99b7e')") (constraint track_width (min 0.710000mm)))
+(rule "Reviewed sense 72cf5fec-9efa-4e10-9015-5ceb0117ae1a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_72cf5fec9efa4e1090155ceb0117ae1a')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed neck 7f409035-299e-41a7-9bdd-9ca0d436fb02" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_IN' && A.Width == 1.280000mm && A.enclosedByArea('Reviewed_7f409035299e41a79bdd9ca0d436fb02')") (constraint track_width (min 1.280000mm)))
+(rule "Reviewed sense 8779bb0a-a274-473b-92b1-a1d4f136e56e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_8779bb0aa274473b92b1a1d4f136e56e')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed sense 8f025453-b342-46b2-a42f-aaf77c302035" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_8f025453b34246b2a42faaf77c302035')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed sense 980dd799-7bd9-436e-9476-bd92c7911f8a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.380000mm && A.enclosedByArea('Reviewed_980dd7997bd9436e9476bd92c7911f8a')") (constraint track_width (min 0.380000mm)))
+(rule "Reviewed sense aad9da37-6684-449f-8c8b-97a2acd645f7" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_aad9da376684449f8c8b97a2acd645f7')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense abc9a30a-6b9c-469a-af33-b60674a8ac95" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_abc9a30a6b9c469aaf33b60674a8ac95')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense b14f9434-cfb0-4894-b004-65edea207aca" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_b14f9434cfb04894b00465edea207aca')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed neck b7380786-c339-4612-bcda-ea6d2ac37f9c" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_SW' && A.Width == 0.500000mm && A.enclosedByArea('Reviewed_b7380786c3394612bcdaea6d2ac37f9c')") (constraint track_width (min 0.500000mm)))
+(rule "Reviewed neck bfd4ecfe-2ab3-4f5b-95ef-4cc8e5d3cd6d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_bfd4ecfe2ab34f5b95ef4cc8e5d3cd6d')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed sense c98edfe3-5d45-4ea6-b81f-6729c3b96c85" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_c98edfe35d454ea6b81f6729c3b96c85')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense d4a33133-586d-4328-9275-b68a0a7d1ff4" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_d4a33133586d43289275b68a0a7d1ff4')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense d7bc8757-72d1-462f-8d20-0e9d003a98b8" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_d7bc875772d1462f8d200e9d003a98b8')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense e3ff82f9-c89f-4a21-8f40-6667b3e6ae57" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_e3ff82f9c89f4a218f406667b3e6ae57')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense ea29c201-9a6c-4279-bec2-bbf933c51690" (layer In2.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_ea29c2019a6c4279bec2bbf933c51690')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense f4c0995a-1c91-4d87-876a-e0d9b6003e01" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.330000mm && A.enclosedByArea('Reviewed_f4c0995a1c914d87876ae0d9b6003e01')") (constraint track_width (min 1.330000mm)))
+(rule "Reviewed sense f735b208-3bd2-496a-8224-19a00362e0f1" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_f735b2083bd2496a822419a00362e0f1')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed neck f8020921-5f85-4f62-b994-2ecd586df787" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_IN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_f80209215f854f62b9942ecd586df787')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed sense faaf56f1-7467-41aa-b0a4-bf9c0d5372a7" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+12_FAN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_faaf56f1746741aab0a4bf9c0d5372a7')") (constraint track_width (min 0.800000mm)))
+
+# Provisional local necks and parallel branches. Review thermal capacity before production.
+(rule "Reviewed parallel-unclassified 04ec5261-ed57-4224-b284-86e471b325bf" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_04ec5261ed574224b28486e471b325bf')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed power-neck 04fd7a79-7607-4144-aeb9-06f2f9fb8116" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_04fd7a7976074144aeb906f2f9fb8116')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified 07b3c506-42bf-4e5c-8e38-216f25da1be6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_07b3c50642bf4e5c8e38216f25da1be6')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 0ded5ff3-0d5b-442b-8398-1ae383420cf9" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_0ded5ff30d5b442b83981ae383420cf9')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 1100e0ce-c65b-45ee-8cd0-91ee0558c783" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.380000mm && A.enclosedByArea('Reviewed_1100e0cec65b45ee8cd091ee0558c783')") (constraint track_width (min 1.380000mm)))
+(rule "Reviewed parallel-unclassified 11054b88-878d-40fc-a410-4863e57534f7" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.390000mm && A.enclosedByArea('Reviewed_11054b88878d40fca4104863e57534f7')") (constraint track_width (min 0.390000mm)))
+(rule "Reviewed parallel-unclassified 1152f320-7eda-41ad-b196-e2c6103f64dd" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.260000mm && A.enclosedByArea('Reviewed_1152f3207eda41adb196e2c6103f64dd')") (constraint track_width (min 0.260000mm)))
+(rule "Reviewed parallel-unclassified 13d85395-3313-46f2-9534-aadb06516700" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_13d85395331346f29534aadb06516700')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified 174630e8-8236-4a4d-a914-4416790a3722" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.910000mm && A.enclosedByArea('Reviewed_174630e882364a4da9144416790a3722')") (constraint track_width (min 0.910000mm)))
+(rule "Reviewed power-neck 211cbba0-98c4-4f92-9d03-1ab2d39d118a" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_211cbba098c44f929d031ab2d39d118a')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 25cef832-45c5-45aa-8a5c-89eb901712d6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.380000mm && A.enclosedByArea('Reviewed_25cef83245c545aa8a5c89eb901712d6')") (constraint track_width (min 1.380000mm)))
+(rule "Reviewed parallel-unclassified 25ee1a20-6754-4b8e-93ad-819075195a44" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_25ee1a2067544b8e93ad819075195a44')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed parallel-unclassified 2bf5a24e-3a23-4de4-b100-a389550bc21b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.780000mm && A.enclosedByArea('Reviewed_2bf5a24e3a234de4b100a389550bc21b')") (constraint track_width (min 0.780000mm)))
+(rule "Reviewed parallel-unclassified 2d3cfe7f-a665-4ccc-86f7-93ee190cbee7" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_2d3cfe7fa6654ccc86f793ee190cbee7')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed power-neck 33224552-452e-4c62-b5d7-1c3f032bfdef" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_33224552452e4c62b5d71c3f032bfdef')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 37c7ed96-e669-4ad7-b3e3-e31cf9e90a9b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_37c7ed96e6694ad7b3e3e31cf9e90a9b')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 38bc6aab-9a3e-4327-886e-cb6942b22d69" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.250000mm && A.enclosedByArea('Reviewed_38bc6aab9a3e4327886ecb6942b22d69')") (constraint track_width (min 1.250000mm)))
+(rule "Reviewed parallel-unclassified 3b5ddcc0-d5c6-4394-95ee-335075dc62ba" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.500000mm && A.enclosedByArea('Reviewed_3b5ddcc0d5c6439495ee335075dc62ba')") (constraint track_width (min 0.500000mm)))
+(rule "Reviewed parallel-unclassified 3c6b41d1-162d-4c67-848e-99ab7eed85a1" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_3c6b41d1162d4c67848e99ab7eed85a1')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified 3de8fcdb-578f-43e5-bfef-5bd6cb463a90" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_3de8fcdb578f43e5bfef5bd6cb463a90')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified 3fc885cd-ad1e-4964-8e5a-7c025a387030" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_3fc885cdad1e49648e5a7c025a387030')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified 41493ba4-5c4c-4970-970b-7a6dc32bb3c5" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_41493ba45c4c4970970b7a6dc32bb3c5')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed parallel-unclassified 4340a19c-9014-4cca-925b-c4e126e0cd96" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_4340a19c90144cca925bc4e126e0cd96')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 49d68632-17b3-4a6d-acdf-58424c6bfe6d" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.420000mm && A.enclosedByArea('Reviewed_49d6863217b34a6dacdf58424c6bfe6d')") (constraint track_width (min 1.420000mm)))
+(rule "Reviewed parallel-unclassified 4b659d31-e23f-457c-baaf-f62859155a01" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.180000mm && A.enclosedByArea('Reviewed_4b659d31e23f457cbaaff62859155a01')") (constraint track_width (min 1.180000mm)))
+(rule "Reviewed parallel-unclassified 4c3b53d4-ce70-49b2-b6c6-9e47d7453c9b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_4c3b53d4ce7049b2b6c69e47d7453c9b')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed power-neck 52ecddec-98cb-405e-8a4c-aeb26c7dd508" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_52ecddec98cb405e8a4caeb26c7dd508')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed power-neck 5535e2d8-7fcc-4c94-b9e2-9fd9f8488c1f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_5535e2d87fcc4c94b9e29fd9f8488c1f')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed power-neck 56c4cb74-71db-4193-a5ef-56f847ad88e2" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_56c4cb7471db4193a5ef56f847ad88e2')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 56d84402-0268-4bf3-b331-9eaa8861807b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.620000mm && A.enclosedByArea('Reviewed_56d8440202684bf3b3319eaa8861807b')") (constraint track_width (min 0.620000mm)))
+(rule "Reviewed parallel-unclassified 5703009f-54a9-4d0c-8472-7cac1b2bb411" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_5703009f54a94d0c84727cac1b2bb411')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed power-neck 5f6acee1-a53f-4089-a77c-472a72bf683e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_5f6acee1a53f4089a77c472a72bf683e')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified 601ba488-0437-4872-a7d8-65eba9df1e2d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_601ba48804374872a7d865eba9df1e2d')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 62c1ae7f-d55b-4a05-88b7-698ee9fb46d3" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_62c1ae7fd55b4a0588b7698ee9fb46d3')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed power-neck 65b8aa3d-5fe8-4ffd-bfcb-d9e154a8c579" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_65b8aa3d5fe84ffdbfcbd9e154a8c579')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified 6718853c-02c9-4ba0-a7b0-3f066adf0931" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.280000mm && A.enclosedByArea('Reviewed_6718853c02c94ba0a7b03f066adf0931')") (constraint track_width (min 0.280000mm)))
+(rule "Reviewed parallel-unclassified 701fc1d3-5634-4de3-8179-33e4dd6ce080" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_701fc1d356344de3817933e4dd6ce080')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified 745d7d28-0851-4148-b74b-f3f9989540d0" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_745d7d2808514148b74bf3f9989540d0')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed sense 766f9909-ab94-4bc7-b1e7-5278d55bc474" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.300000mm && A.enclosedByArea('Reviewed_766f9909ab944bc7b1e75278d55bc474')") (constraint track_width (min 0.300000mm)))
+(rule "Reviewed power-neck 77aaebcc-5124-4db9-81e7-576e90d43def" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_77aaebcc51244db981e7576e90d43def')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense 78b28fae-4c7a-4d0e-acae-8bb5e7b1129d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_78b28fae4c7a4d0eacae8bb5e7b1129d')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 79aa6280-174a-47af-9a8e-a28964acda1f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_79aa6280174a47af9a8ea28964acda1f')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed sense 79ff669b-b280-47f3-8475-3c8d8c5b1ddc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_79ff669bb28047f384753c8d8c5b1ddc')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense 7c88497e-a024-48c2-87f5-ade98407d8d1" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.300000mm && A.enclosedByArea('Reviewed_7c88497ea02448c287f5ade98407d8d1')") (constraint track_width (min 0.300000mm)))
+(rule "Reviewed parallel-unclassified 7d8da167-0c99-421a-8dc5-123316cba662" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_7d8da1670c99421a8dc5123316cba662')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed power-neck 83108b27-766a-45e5-863a-173ce31c50a6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_83108b27766a45e5863a173ce31c50a6')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed power-neck 84c4b9f1-33aa-45f1-9c5f-3b811290586e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_84c4b9f133aa45f19c5f3b811290586e')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 87895ae8-bd07-42e0-bbb6-8d5a9a20c400" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_87895ae8bd0742e0bbb68d5a9a20c400')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 889496ca-a553-43d5-8dc6-53514ad671d8" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_889496caa55343d58dc653514ad671d8')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 88a901be-cf34-4ece-8f42-d35f1b917568" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.250000mm && A.enclosedByArea('Reviewed_88a901becf344ece8f42d35f1b917568')") (constraint track_width (min 1.250000mm)))
+(rule "Reviewed parallel-unclassified 8ea85bf2-6936-4d50-8c75-33bc1e5f2d0b" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.500000mm && A.enclosedByArea('Reviewed_8ea85bf269364d508c7533bc1e5f2d0b')") (constraint track_width (min 0.500000mm)))
+(rule "Reviewed sense 967c334b-993d-4fb6-b211-f973c8bcfdea" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_967c334b993d4fb6b211f973c8bcfdea')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 98d1d0d4-4cdd-44ae-bc6b-35a1ff8df726" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_98d1d0d44cdd44aebc6b35a1ff8df726')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed parallel-unclassified 9a2e7ee7-e641-4180-8b8c-c1f4fcf55d73" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_9a2e7ee7e64141808b8cc1f4fcf55d73')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified 9a391e13-5694-4711-b82c-944f352c1b1a" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.230000mm && A.enclosedByArea('Reviewed_9a391e1356944711b82c944f352c1b1a')") (constraint track_width (min 0.230000mm)))
+(rule "Reviewed parallel-unclassified 9bd4cc28-2b5d-49ff-905b-25c28e8fe0be" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.260000mm && A.enclosedByArea('Reviewed_9bd4cc282b5d49ff905b25c28e8fe0be')") (constraint track_width (min 0.260000mm)))
+(rule "Reviewed sense 9d6f9c79-ef9e-42ef-826c-09a68a88d6d6" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_9d6f9c79ef9e42ef826c09a68a88d6d6')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified 9f746223-65ab-4d9e-92e5-a181479dde73" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_9f74622365ab4d9e92e5a181479dde73')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified a04f4b77-00ff-4c50-bc8e-d592e190158b" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_a04f4b7700ff4c50bc8ed592e190158b')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed sense a3d05f98-e523-4237-a870-a690fc68c899" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.300000mm && A.enclosedByArea('Reviewed_a3d05f98e5234237a870a690fc68c899')") (constraint track_width (min 0.300000mm)))
+(rule "Reviewed parallel-unclassified a694eebf-498a-4cf6-ac1a-95e9015745fc" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.250000mm && A.enclosedByArea('Reviewed_a694eebf498a4cf6ac1a95e9015745fc')") (constraint track_width (min 1.250000mm)))
+(rule "Reviewed parallel-unclassified a75c15c9-237a-4731-ab09-e2ed824a4da0" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.400000mm && A.enclosedByArea('Reviewed_a75c15c9237a4731ab09e2ed824a4da0')") (constraint track_width (min 0.400000mm)))
+(rule "Reviewed power-neck a77da386-a741-4367-a244-97e69f6e4a2a" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_a77da386a7414367a24497e69f6e4a2a')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified ac3968b6-ecf4-493c-a46c-004bb09bdf57" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_ac3968b6ecf4493ca46c004bb09bdf57')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified ac632d5c-35c7-4daf-b20f-72cddbb648f6" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_ac632d5c35c74dafb20f72cddbb648f6')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed parallel-unclassified ad37418f-3de3-4243-af31-798881daf3e2" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.280000mm && A.enclosedByArea('Reviewed_ad37418f3de34243af31798881daf3e2')") (constraint track_width (min 0.280000mm)))
+(rule "Reviewed power-neck ada2f11f-25ec-4b1c-a25d-cde7fe57188d" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_ada2f11f25ec4b1ca25dcde7fe57188d')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed parallel-unclassified ae1851a4-bdae-402f-9ef3-d930329f42ca" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_ae1851a4bdae402f9ef3d930329f42ca')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified af2992c3-57af-41f7-ae00-f5304c8ad9a1" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.280000mm && A.enclosedByArea('Reviewed_af2992c357af41f7ae00f5304c8ad9a1')") (constraint track_width (min 0.280000mm)))
+(rule "Reviewed parallel-unclassified b279cbd6-d9e1-4de7-993d-13e3219f9437" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == '+24_LOAD' && A.Width == 1.120000mm && A.enclosedByArea('Reviewed_b279cbd6d9e14de7993d13e3219f9437')") (constraint track_width (min 1.120000mm)))
+(rule "Reviewed parallel-unclassified bce4dd71-9998-4d92-ad40-9ad980406ddf" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_bce4dd7199984d92ad409ad980406ddf')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed power-neck bee233df-6fb6-4a4e-9166-959bcb742b9f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_bee233df6fb64a4e9166959bcb742b9f')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified c0edf78d-1a15-4040-adee-0c7b67d599bf" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_c0edf78d1a154040adee0c7b67d599bf')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed power-neck c2632917-3f9e-41e6-9b92-3c4047c0b5c4" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_c26329173f9e41e69b923c4047c0b5c4')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified c2ad01b7-6725-4ac1-b2e6-172ca9f1d4b1" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.200000mm && A.enclosedByArea('Reviewed_c2ad01b767254ac1b2e6172ca9f1d4b1')") (constraint track_width (min 0.200000mm)))
+(rule "Reviewed parallel-unclassified c59f0924-6a1b-463c-9127-209ef23260c3" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_c59f09246a1b463c9127209ef23260c3')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified c7555b32-fc3e-45d2-90e3-9bf780768acf" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_c7555b32fc3e45d290e39bf780768acf')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed power-neck c774c6b5-75c7-4317-b7e0-3c4fd61f8d8c" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_c774c6b575c74317b7e03c4fd61f8d8c')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified ca588ec2-8764-490d-b154-0e4716b10280" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.000000mm && A.enclosedByArea('Reviewed_ca588ec28764490db1540e4716b10280')") (constraint track_width (min 1.000000mm)))
+(rule "Reviewed parallel-unclassified cb5ba44d-9211-478c-91f6-1d9c16a9e5da" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_cb5ba44d9211478c91f61d9c16a9e5da')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed power-neck cbb3dfc7-8e25-4912-b96b-a46b3eda9f9e" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_cbb3dfc78e254912b96ba46b3eda9f9e')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed power-neck cc2dbb6c-b632-46d8-a5db-a1a16e8b9cc9" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_cc2dbb6cb63246d8a5dba1a16e8b9cc9')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified d5f8666f-0ac7-4d34-bbe0-6971d963d86f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.250000mm && A.enclosedByArea('Reviewed_d5f8666f0ac74d34bbe06971d963d86f')") (constraint track_width (min 1.250000mm)))
+(rule "Reviewed parallel-unclassified d6b8d9c0-91b9-4aff-9ba6-fbde422c284a" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_d6b8d9c091b94aff9ba6fbde422c284a')") (constraint track_width (min 0.600000mm)))
+(rule "Reviewed parallel-unclassified d9a0f4b7-c4d6-4160-a63c-dc54ad3ab078" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == '+5_AUX' && A.Width == 0.260000mm && A.enclosedByArea('Reviewed_d9a0f4b7c4d64160a63cdc54ad3ab078')") (constraint track_width (min 0.260000mm)))
+(rule "Reviewed power-neck dac560b9-8b17-4e68-a41b-0a1cc05f4729" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_dac560b98b174e68a41b0a1cc05f4729')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified de4dfd42-ce0a-42bb-8a9e-e20791805cf6" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_de4dfd42ce0a42bb8a9ee20791805cf6')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified de8018ad-55c9-4541-9371-4ddcbd671ab2" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_de8018ad55c9454193714ddcbd671ab2')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified e7018655-4d3b-49da-8913-d1ae79ba774f" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_e70186554d3b49da8913d1ae79ba774f')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed power-neck f07300b3-da40-4566-b311-c048485f547d" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T1_VIN' && A.Width == 1.200000mm && A.enclosedByArea('Reviewed_f07300b3da404566b311c048485f547d')") (constraint track_width (min 1.200000mm)))
+(rule "Reviewed parallel-unclassified f5335573-0314-47cd-ae33-d0bb5f5ba17f" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'T2_VIN' && A.Width == 0.800000mm && A.enclosedByArea('Reviewed_f5335573031447cdae33d0bb5f5ba17f')") (constraint track_width (min 0.800000mm)))
+(rule "Reviewed sense f80e91e8-91ff-45f2-826e-139aa73b955c" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T3_VIN' && A.Width == 0.300000mm && A.enclosedByArea('Reviewed_f80e91e891ff45f2826e139aa73b955c')") (constraint track_width (min 0.300000mm)))
+(rule "Reviewed parallel-unclassified f8627498-e2cf-4ca3-8150-d8250e9c6a45" (layer F.Cu) (condition "A.Type == 'Track' && A.NetName == 'T4_VIN' && A.Width == 1.250000mm && A.enclosedByArea('Reviewed_f8627498e2cf4ca38150d8250e9c6a45')") (constraint track_width (min 1.250000mm)))
+(rule "Reviewed parallel-unclassified fb55887c-543a-4dd4-ad04-2534bb2348b3" (layer B.Cu) (condition "A.Type == 'Track' && A.NetName == 'FAN_VIN' && A.Width == 0.600000mm && A.enclosedByArea('Reviewed_fb55887c543a4dd4ad042534bb2348b3')") (constraint track_width (min 0.600000mm)))

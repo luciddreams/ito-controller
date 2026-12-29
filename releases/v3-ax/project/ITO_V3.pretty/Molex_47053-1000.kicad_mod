@@ -1,0 +1,210 @@
+(footprint "Molex_47053-1000"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(locked yes)
+	(layer "F.Cu")
+	(descr "Molex 47053-1000 / 470531000; 4-wire CPU fan header; SD-47053-001; body10.20x5.84; top view pin1 left, locator behind pin3; origin body centre")
+	(tags "Molex KK254 47053 4pin fan CPU C3025061")
+	(property "Reference" "REF**"
+		(at 0 -4.25 0)
+		(layer "F.SilkS")
+		(uuid "c2af3f93-4d56-4b2d-b3cd-177f9dfd9b0b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Molex_47053-1000"
+		(at 0 4.25 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b519c3aa-4fb7-4017-8c05-d36796f7faf6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5408d114-2797-46e1-a63a-56dd0917f373")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "4wire12V0.5Amax fan. Keyed4pin CPU header."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7f457a7-146c-4485-bb9f-3ae1c9537954")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.55 -0.5)
+		(end -5.55 1.25)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f35f386a-e9d2-46b0-8a9e-83846833a6d4")
+	)
+	(fp_rect
+		(start -5.25 -3.1)
+		(end 5.25 3.1)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "41dc479b-5e04-4412-a55c-213632664e02")
+	)
+	(fp_rect
+		(start -5.65 -3.45)
+		(end 5.65 3.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "a165616b-7555-4fdb-9ffa-45f2e4ca52d5")
+	)
+	(fp_line
+		(start -5.55 1.25)
+		(end -4.65 1.25)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3778bb63-9bed-421b-bed5-70147e0766bc")
+	)
+	(fp_line
+		(start -5.1 -2.92)
+		(end 5.1 -2.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "76fbd9fb-17ed-4e6a-a11f-88e54d5a6954")
+	)
+	(fp_line
+		(start -5.1 1.92)
+		(end -5.1 -2.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "52fb1e5b-5323-441b-9696-7cfb2da04945")
+	)
+	(fp_line
+		(start -4.1 2.92)
+		(end -5.1 1.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "85226ccf-a248-4069-b304-c2a3f0b5ea8e")
+	)
+	(fp_line
+		(start 5.1 -2.92)
+		(end 5.1 2.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "fc2df617-21e8-4a63-863a-7b67b70c1a58")
+	)
+	(fp_line
+		(start 5.1 2.92)
+		(end -4.1 2.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "a1488418-fb0f-451e-b0d8-f60ab80e6e64")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.54 -7.005 0)
+		(layer "F.Fab")
+		(uuid "06ec45e1-1f31-41ad-a4d5-a515ed9bcb66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at 1.27 -1.78)
+		(size 1.25 1.25)
+		(drill 1.25)
+		(layers "*.Cu" "*.Mask")
+		(uuid "3d14caba-579d-4679-a374-8c9c0094f527")
+	)
+	(pad "1" thru_hole rect
+		(at -3.81 0.38)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "878b2ce5-4c0c-45e5-8e18-dcc8db62ae7d")
+	)
+	(pad "2" thru_hole circle
+		(at -1.27 0.38)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "c27c9cb1-db55-401d-b32e-32e49177c2ee")
+	)
+	(pad "3" thru_hole circle
+		(at 1.27 0.38)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "35e074cf-39b7-403c-9086-ab068076e7ed")
+	)
+	(pad "4" thru_hole circle
+		(at 3.81 0.38)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "70e37d3d-4aa6-414c-95e1-4c941bc7e219")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Molex_47053-1000_dimensioned.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

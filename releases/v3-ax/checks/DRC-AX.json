@@ -1,0 +1,859 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T21:04:22",
+    "ignored_checks": [
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "ito-controller-v3.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5_AUX] on F.Cu, length 1.1506 mm",
+                    "pos": {
+                        "x": 84.726777,
+                        "y": 54.45962
+                    },
+                    "uuid": "4a960333-a904-4020-a1a1-c6abbee9158b"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+5_AUX] on B.Cu, length 2.4042 mm",
+                    "pos": {
+                        "x": 77.95,
+                        "y": 57.65
+                    },
+                    "uuid": "71335484-d4a6-49da-8db0-0a4c489adfcc"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+24_LOAD] on F.Cu, length 0.7778 mm",
+                    "pos": {
+                        "x": 34.0,
+                        "y": 80.6
+                    },
+                    "uuid": "ac23d2e9-b2d3-4f7c-a82a-8236cb9e28f6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+24_LOAD] on B.Cu, length 2.9698 mm",
+                    "pos": {
+                        "x": 59.2,
+                        "y": 75.6
+                    },
+                    "uuid": "5b4d5f08-ee26-432c-a2b2-04a85ad04eaa"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [+24_LOAD] on B.Cu, length 3.0000 mm",
+                    "pos": {
+                        "x": 51.9,
+                        "y": 64.0
+                    },
+                    "uuid": "6449f4d0-8cec-4627-aa70-5cb99078ae4e"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FAN_VIN] on B.Cu, length 0.6718 mm",
+                    "pos": {
+                        "x": 83.85,
+                        "y": 84.85
+                    },
+                    "uuid": "1bfe6eea-bf20-461c-a97d-8af1b4ef4b15"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [FAN_VIN] on B.Cu, length 4.4058 mm",
+                    "pos": {
+                        "x": 85.2,
+                        "y": 91.0
+                    },
+                    "uuid": "d1e25f9b-8102-4f82-9702-3267144a0cf6"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [VIN_SENSE_N] on F.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 35.6,
+                        "y": 79.1
+                    },
+                    "uuid": "d9515a8a-0ef9-4557-996a-00b10464b75a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1310 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D101",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 19.5
+                    },
+                    "uuid": "201f6bac-0590-446a-a136-f3fe789e7395"
+                },
+                {
+                    "description": "Reference field of U11",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "45a53b84-9cde-4355-a59d-e8ca5ce3eabe"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1332 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D101",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 19.5
+                    },
+                    "uuid": "201f6bac-0590-446a-a136-f3fe789e7395"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0938 mm)",
+            "items": [
+                {
+                    "description": "Segment of D101 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.35,
+                        "y": 23.01
+                    },
+                    "uuid": "71ff2c64-e282-4283-bbd4-56a03a739056"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D101 on F.Silkscreen",
+                    "pos": {
+                        "x": 13.65,
+                        "y": 23.01
+                    },
+                    "uuid": "c6ab71c3-3c6b-407b-a6a3-34b04853eaf5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U11",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "45a53b84-9cde-4355-a59d-e8ca5ce3eabe"
+                },
+                {
+                    "description": "Segment of D101 on F.Silkscreen",
+                    "pos": {
+                        "x": 10.35,
+                        "y": 23.01
+                    },
+                    "uuid": "71ff2c64-e282-4283-bbd4-56a03a739056"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0938 mm)",
+            "items": [
+                {
+                    "description": "Segment of D201 on F.Silkscreen",
+                    "pos": {
+                        "x": 48.35,
+                        "y": 23.01
+                    },
+                    "uuid": "ba965829-448a-43ca-a56c-93a753d38477"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 19.5
+                    },
+                    "uuid": "ef669972-3714-4f14-b10c-055d77973767"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0543 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U12",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "3386b7a5-3a07-4538-8b8b-58eec3fcd8ac"
+                },
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 19.5
+                    },
+                    "uuid": "ef669972-3714-4f14-b10c-055d77973767"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U12",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "3386b7a5-3a07-4538-8b8b-58eec3fcd8ac"
+                },
+                {
+                    "description": "Segment of D201 on F.Silkscreen",
+                    "pos": {
+                        "x": 48.35,
+                        "y": 23.01
+                    },
+                    "uuid": "ba965829-448a-43ca-a56c-93a753d38477"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D201 on F.Silkscreen",
+                    "pos": {
+                        "x": 51.65,
+                        "y": 23.01
+                    },
+                    "uuid": "29b981df-5fba-4675-9c6b-456dd73eac24"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Rectangle of J33 on F.Silkscreen",
+                    "pos": {
+                        "x": 56.495,
+                        "y": 92.0
+                    },
+                    "uuid": "05868c2b-e04d-4957-85ee-1fcbe7557ec9"
+                },
+                {
+                    "description": "Reference field of J32",
+                    "pos": {
+                        "x": 58.563203,
+                        "y": 92.094999
+                    },
+                    "uuid": "fcc5a0b2-0bf7-487f-a8d5-c3bbbc13b6dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0951 mm)",
+            "items": [
+                {
+                    "description": "Reference field of C42",
+                    "pos": {
+                        "x": 75.970201,
+                        "y": 93.337527
+                    },
+                    "uuid": "c5773889-05c4-4340-a0ce-ca3b35e18008"
+                },
+                {
+                    "description": "Rectangle of J21 on F.Silkscreen",
+                    "pos": {
+                        "x": 74.945,
+                        "y": 92.55
+                    },
+                    "uuid": "ec5a5d46-47c1-44f3-9d58-765d59655b9e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0543 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D401",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 19.5
+                    },
+                    "uuid": "27bfa656-179f-456a-955a-d6a6f61ecb1a"
+                },
+                {
+                    "description": "Reference field of U14",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "558bb0ea-54c3-4507-920a-b2daa61b5b08"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1073 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D401",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 19.5
+                    },
+                    "uuid": "27bfa656-179f-456a-955a-d6a6f61ecb1a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D401 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.35,
+                        "y": 23.01
+                    },
+                    "uuid": "1b7ff250-bcb8-40dd-8df0-5a422a3f2bf9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D401 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.35,
+                        "y": 23.01
+                    },
+                    "uuid": "1b7ff250-bcb8-40dd-8df0-5a422a3f2bf9"
+                },
+                {
+                    "description": "Reference field of U14",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "558bb0ea-54c3-4507-920a-b2daa61b5b08"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D401 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.65,
+                        "y": 23.01
+                    },
+                    "uuid": "1b0efecf-40be-4504-99d5-243ef3c99d6f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.1310 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D301",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 19.5
+                    },
+                    "uuid": "68a220de-408f-469a-a186-d506d29a26c8"
+                },
+                {
+                    "description": "Reference field of U13",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "abe617c1-5556-4b9a-aea2-7ecb4f8872e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D301",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 19.5
+                    },
+                    "uuid": "68a220de-408f-469a-a186-d506d29a26c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D301 on F.Silkscreen",
+                    "pos": {
+                        "x": 89.65,
+                        "y": 23.01
+                    },
+                    "uuid": "6dd83f7a-2c3a-4fb3-af41-3466a06c23d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0721 mm)",
+            "items": [
+                {
+                    "description": "Segment of D301 on F.Silkscreen",
+                    "pos": {
+                        "x": 86.35,
+                        "y": 23.01
+                    },
+                    "uuid": "93cf6e76-cefc-44ed-b090-55f59ec3b129"
+                },
+                {
+                    "description": "Reference field of U13",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "abe617c1-5556-4b9a-aea2-7ecb4f8872e2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance (board setup constraints silk clearance 0.1500 mm; actual 0.0000 mm)",
+            "items": [
+                {
+                    "description": "Segment of D301 on F.Silkscreen",
+                    "pos": {
+                        "x": 86.35,
+                        "y": 23.01
+                    },
+                    "uuid": "93cf6e76-cefc-44ed-b090-55f59ec3b129"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D101",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 19.5
+                    },
+                    "uuid": "201f6bac-0590-446a-a136-f3fe789e7395"
+                },
+                {
+                    "description": "Pad 2 [GND] of C104 on F.Cu",
+                    "pos": {
+                        "x": 8.475,
+                        "y": 20.0
+                    },
+                    "uuid": "743a7728-f280-469b-9fe8-69714857c1f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C104 on F.Cu",
+                    "pos": {
+                        "x": 8.475,
+                        "y": 20.0
+                    },
+                    "uuid": "743a7728-f280-469b-9fe8-69714857c1f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [T1_SW] of Q101 on F.Cu",
+                    "pos": {
+                        "x": 16.76,
+                        "y": 19.28
+                    },
+                    "uuid": "1b312b35-09a3-424c-a4fb-1673950f663f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U11",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "45a53b84-9cde-4355-a59d-e8ca5ce3eabe"
+                },
+                {
+                    "description": "Pad 1 [T1_BST] of D101 on F.Cu",
+                    "pos": {
+                        "x": 12.0,
+                        "y": 21.5
+                    },
+                    "uuid": "7408e725-8921-4593-80ab-ac890a6fa6a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [T2_SW] of Q201 on F.Cu",
+                    "pos": {
+                        "x": 54.76,
+                        "y": 19.28
+                    },
+                    "uuid": "4a1c1994-b228-4fea-bd4e-82499e120cc0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D201",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 19.5
+                    },
+                    "uuid": "ef669972-3714-4f14-b10c-055d77973767"
+                },
+                {
+                    "description": "Pad 2 [GND] of C204 on F.Cu",
+                    "pos": {
+                        "x": 46.475,
+                        "y": 20.0
+                    },
+                    "uuid": "6351337c-07c3-427a-90f1-dc2f9a31edf1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C204 on F.Cu",
+                    "pos": {
+                        "x": 46.475,
+                        "y": 20.0
+                    },
+                    "uuid": "6351337c-07c3-427a-90f1-dc2f9a31edf1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U12",
+                    "pos": {
+                        "x": 49.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "3386b7a5-3a07-4538-8b8b-58eec3fcd8ac"
+                },
+                {
+                    "description": "Pad 1 [T2_BST] of D201 on F.Cu",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 21.5
+                    },
+                    "uuid": "311acd4a-57c2-4916-9853-4c4620f58456"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D401",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 19.5
+                    },
+                    "uuid": "27bfa656-179f-456a-955a-d6a6f61ecb1a"
+                },
+                {
+                    "description": "Pad 2 [GND] of C404 on F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 20.0
+                    },
+                    "uuid": "b4be2f98-2765-41e1-b3e7-cfa5ab21742b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C404 on F.Cu",
+                    "pos": {
+                        "x": 122.475,
+                        "y": 20.0
+                    },
+                    "uuid": "b4be2f98-2765-41e1-b3e7-cfa5ab21742b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U14",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "558bb0ea-54c3-4507-920a-b2daa61b5b08"
+                },
+                {
+                    "description": "Pad 1 [T4_BST] of D401 on F.Cu",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 21.5
+                    },
+                    "uuid": "ba792af3-98fa-4b01-a346-1efc6263d2e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [T4_SW] of Q401 on F.Cu",
+                    "pos": {
+                        "x": 130.76,
+                        "y": 19.28
+                    },
+                    "uuid": "5189d34c-e79d-4e9d-aaf0-64bc3d373722"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D301",
+                    "pos": {
+                        "x": 85.5,
+                        "y": 19.5
+                    },
+                    "uuid": "68a220de-408f-469a-a186-d506d29a26c8"
+                },
+                {
+                    "description": "Pad 2 [GND] of C304 on F.Cu",
+                    "pos": {
+                        "x": 84.475,
+                        "y": 20.0
+                    },
+                    "uuid": "33a1e85a-45c7-4579-8d43-7d68b77e66a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 3 [T3_SW] of Q301 on F.Cu",
+                    "pos": {
+                        "x": 92.76,
+                        "y": 19.28
+                    },
+                    "uuid": "a2c60820-c105-4063-8f7f-47b306d997de"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U13",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 21.939999
+                    },
+                    "uuid": "abe617c1-5556-4b9a-aea2-7ecb4f8872e2"
+                },
+                {
+                    "description": "Pad 1 [T3_BST] of D301 on F.Cu",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 21.5
+                    },
+                    "uuid": "139b2528-b5b3-44b8-ad21-39e5440e43b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Pad 2 [GND] of C304 on F.Cu",
+                    "pos": {
+                        "x": 84.475,
+                        "y": 20.0
+                    },
+                    "uuid": "33a1e85a-45c7-4579-8d43-7d68b77e66a6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

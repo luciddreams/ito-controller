@@ -1,0 +1,151 @@
+(footprint "Infineon_DPAK_TO252_3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "IRLR024N DPAK:1=gate,2=drain tab,3=source; exposed gate/source leads and drain tab")
+	(property "Reference" "REF**"
+		(at 0 -5 0)
+		(layer "F.SilkS")
+		(uuid "c2c2fe5a-a67e-491d-b2f9-c56cac622de3")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Infineon_DPAK_TO252_3"
+		(at 0 5 0)
+		(layer "F.Fab")
+		(uuid "58cf1d26-b98a-48c0-b4c6-4d035373b34a")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0bc92f53-47b0-4be3-8bed-3ec9b72c3341")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3e8ec484-f0f1-4dcb-8046-86ce531de476")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -3.365 -3.81)
+		(end -3.115 -3.81)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "6aa7ae09-ed71-450b-87d5-64031c556525")
+	)
+	(fp_rect
+		(start -6.08 -3.49)
+		(end 5.035 3.49)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6a4c1cc6-a866-4a47-9c7c-5c04e1cdd04e")
+	)
+	(fp_rect
+		(start -3.365 -3.11)
+		(end 3.365 3.11)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2ee778a6-3070-4f1e-b441-32d703f397dc")
+	)
+	(pad "" smd roundrect
+		(at 0.385 -1.525)
+		(size 3.05 2.75)
+		(layers "F.Paste")
+		(roundrect_rratio 0.090909)
+		(thermal_bridge_angle 45)
+		(uuid "ab4f3df4-1c3d-449e-b899-e675bddb46ae")
+	)
+	(pad "" smd roundrect
+		(at 0.385 1.525)
+		(size 3.05 2.75)
+		(layers "F.Paste")
+		(roundrect_rratio 0.090909)
+		(thermal_bridge_angle 45)
+		(uuid "097e9e25-be62-4418-9350-0ca07abbefbd")
+	)
+	(pad "" smd roundrect
+		(at 3.735 -1.525)
+		(size 3.05 2.75)
+		(layers "F.Paste")
+		(roundrect_rratio 0.090909)
+		(thermal_bridge_angle 45)
+		(uuid "a4873397-842e-4bc5-a5dc-1ca817bc36e6")
+	)
+	(pad "" smd roundrect
+		(at 3.735 1.525)
+		(size 3.05 2.75)
+		(layers "F.Paste")
+		(roundrect_rratio 0.090909)
+		(thermal_bridge_angle 45)
+		(uuid "0f07a1d5-d0eb-4e7a-a033-b6506e327518")
+	)
+	(pad "1" smd roundrect
+		(at -4.24 -2.28)
+		(size 2.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.208333)
+		(uuid "c9b2a4b3-d3a8-4c36-9912-434c56e3ef47")
+	)
+	(pad "2" smd roundrect
+		(at 2.06 0)
+		(size 6.4 5.8)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.043103)
+		(uuid "c0823812-e94f-446f-99c3-1f16a24fbda0")
+	)
+	(pad "3" smd roundrect
+		(at -4.24 2.28)
+		(size 2.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.208333)
+		(uuid "04cc47ea-5ce1-49de-b677-cc6aa08d8fc5")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/TO-252-2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

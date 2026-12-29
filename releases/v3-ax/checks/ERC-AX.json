@@ -1,0 +1,91 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-20T21:03:05",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0",
+            "violations": []
+        },
+        {
+            "path": "/01 Input and logic power/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/b57e3fa9-aa8a-5772-9435-688f72d3a49d",
+            "violations": []
+        },
+        {
+            "path": "/02 MCU and control/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/7a4382d5-4927-50b9-8f07-3e73ce639466",
+            "violations": []
+        },
+        {
+            "path": "/03 Heater and input monitor/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/c40c1289-5485-564f-86b2-10ae3d9fae04",
+            "violations": []
+        },
+        {
+            "path": "/04 Fan supply/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/283fcc50-5365-5d98-b75d-264f2e6cef0b",
+            "violations": []
+        },
+        {
+            "path": "/05 Fan interfaces/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/32483187-fdda-5362-9a1d-81c4eb974988",
+            "violations": []
+        },
+        {
+            "path": "/07 TEC current regulator 1/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/98efdf0a-5490-5b7f-8463-68dfcf23b2eb",
+            "violations": []
+        },
+        {
+            "path": "/08 TEC current regulator 2/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/78e9589b-00c3-5bb3-a676-3dfb94c9de2a",
+            "violations": []
+        },
+        {
+            "path": "/09 TEC current regulator 3/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/52bf7784-fe7d-5f78-aeab-3b41bd5d504d",
+            "violations": []
+        },
+        {
+            "path": "/10 TEC current regulator 4/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/aad2cae4-b1ff-5ec0-80ec-5340923f3262",
+            "violations": []
+        },
+        {
+            "path": "/12 Temperature and ambient/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/d50dfb13-aa33-5832-b630-27e829c26abc",
+            "violations": []
+        },
+        {
+            "path": "/13 Service testpoints/",
+            "uuid_path": "/d893967e-44b8-564a-bf37-31a99da00aa0/2b8362df-458c-5eb9-bf47-c557586853f8",
+            "violations": []
+        }
+    ],
+    "source": "ito-controller-v3.kicad_sch"
+}

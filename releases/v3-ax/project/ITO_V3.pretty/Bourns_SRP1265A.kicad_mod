@@ -1,0 +1,112 @@
+(footprint "Bourns_SRP1265A"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bourns SRP1265A lead-frame terminal; manufacturer land14.2mm overall,8mm gap,5mm height")
+	(property "Reference" "REF**"
+		(at 0 -5 0)
+		(layer "F.SilkS")
+		(uuid "f4b131df-a87a-4c18-8fac-8de91e65fd98")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Bourns_SRP1265A"
+		(at 0 5 0)
+		(layer "F.Fab")
+		(uuid "bf7349b1-5166-414a-818e-7470c2cf745e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "540143d0-ae02-4b26-8d41-a64d11e303f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb3734bb-cf58-495d-87cb-6e806564e301")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -6.75 -6.95)
+		(end -6.5 -6.95)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "28bc90de-e71b-4d3f-8dc3-047fd83c81b5")
+	)
+	(fp_rect
+		(start -7.35 -6.5)
+		(end 7.35 6.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "09870209-c60a-4f8d-acb0-c5d939c0e3e7")
+	)
+	(fp_rect
+		(start -6.75 -6.25)
+		(end 6.75 6.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "96a1fccb-274c-4906-847e-998901b1c5a0")
+	)
+	(pad "1" smd roundrect
+		(at -5.55 0)
+		(size 3.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "a3c8833d-a1e8-4eb6-9408-e4f2ec4c53c4")
+	)
+	(pad "2" smd roundrect
+		(at 5.55 0)
+		(size 3.1 5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "4d44419b-aafb-46c0-befb-3f54290ee60a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/Bourns_SRP1265A_dimensioned.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

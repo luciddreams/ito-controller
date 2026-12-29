@@ -1,0 +1,142 @@
+(footprint "CENKER_CKST1206_68uH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "CENKER CKST1206; 13.45x12.6x6 mm; manufacturer page-1 land pattern H10.5 I4.0 J4.5, larger stated terminal variant")
+	(tags "CENKER CKST1206 68uH C3002736")
+	(property "Reference" "REF**"
+		(at 0 -7.5 180)
+		(layer "F.SilkS")
+		(uuid "f65e4ccd-3f75-4c93-8d6a-fc28eaab17dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CENKER_CKST1206_68uH"
+		(at 0 7.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0930969e-e776-420e-baf4-a0e4e33f1161")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a10ad7cf-f40c-4ab9-83f3-5cba15933b30")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "3.3A Irms /4.5A Isat candidate; datasheet land pattern verified separately."
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0e9c0842-8362-487b-a6a0-c130f87925eb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6.9 -6.5)
+		(end -6.9 -2.6)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "425c7ea7-1eda-4231-956f-7abccbe5e950")
+	)
+	(fp_line
+		(start -6.9 -6.5)
+		(end 6.9 -6.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0f090562-d218-4ba4-be67-a833b6f9a6d9")
+	)
+	(fp_line
+		(start -6.9 2.6)
+		(end -6.9 6.5)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a4c842fd-fda0-4ce2-85bc-fc2e164e8fc3")
+	)
+	(fp_rect
+		(start -7.5 -6.75)
+		(end 7.5 6.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "39393329-bcf9-4495-8739-dc10159d64b6")
+	)
+	(fp_rect
+		(start -6.725 -6.3)
+		(end 6.725 6.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "d2221691-8c8d-4112-9b7a-4e3e11cb84ca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.27 10.305 180)
+		(layer "F.Fab")
+		(uuid "6bbf694b-951b-4698-99ca-26e4bb8d8481")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -5.25 0)
+		(size 4 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "bdefb113-838a-4725-9597-3ac5b40d679b")
+	)
+	(pad "2" smd rect
+		(at 5.25 0)
+		(size 4 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f89d7155-b88b-48cc-a135-8df3cec566b9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/CENKER_CKST1206_dimensioned.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
